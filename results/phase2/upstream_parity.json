@@ -1,0 +1,151 @@
+{
+  "device": "cuda:0",
+  "cpu_threads": 1,
+  "max_absolute_error": 5.364418029785156e-07,
+  "absolute_tolerance": 2e-05,
+  "cases": [
+    {
+      "case": "12007",
+      "optimized": 0.9605585336685181,
+      "upstream": 0.9605585932731628,
+      "absolute_error": 5.960464477539063e-08,
+      "pairs": 5,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 1.096208500006469
+    },
+    {
+      "case": "11942",
+      "optimized": 0.8533555269241333,
+      "upstream": 0.8533555865287781,
+      "absolute_error": 5.960464477539063e-08,
+      "pairs": 20,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 1.1743289000005461
+    },
+    {
+      "case": "15101",
+      "optimized": 0.9138372540473938,
+      "upstream": 0.9138374328613281,
+      "absolute_error": 1.7881393432617188e-07,
+      "pairs": 3,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.1613894000183791
+    },
+    {
+      "case": "17258",
+      "optimized": 0.5068497061729431,
+      "upstream": 0.5068494081497192,
+      "absolute_error": 2.980232238769531e-07,
+      "pairs": 3,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.15535099999397062
+    },
+    {
+      "case": "14871",
+      "optimized": 0.5637530088424683,
+      "upstream": 0.563753068447113,
+      "absolute_error": 5.960464477539063e-08,
+      "pairs": 27,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 1.3869396999944001
+    },
+    {
+      "case": "13285",
+      "optimized": 0.7095031142234802,
+      "upstream": 0.709503173828125,
+      "absolute_error": 5.960464477539063e-08,
+      "pairs": 13,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 1.054264600010356
+    },
+    {
+      "case": "12821",
+      "optimized": 0.8920071125030518,
+      "upstream": 0.8920072913169861,
+      "absolute_error": 1.7881393432617188e-07,
+      "pairs": 1,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.1588286999904085
+    },
+    {
+      "case": "13698",
+      "optimized": 0.8856198191642761,
+      "upstream": 0.8856198191642761,
+      "absolute_error": 0.0,
+      "pairs": 12,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.6542427999956999
+    },
+    {
+      "case": "12192",
+      "optimized": 0.5239614844322205,
+      "upstream": 0.5239609479904175,
+      "absolute_error": 5.364418029785156e-07,
+      "pairs": 18,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 1.007363599987002
+    },
+    {
+      "case": "17724",
+      "optimized": 0.8652092814445496,
+      "upstream": 0.8652089834213257,
+      "absolute_error": 2.980232238769531e-07,
+      "pairs": 14,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.7885558999842033
+    },
+    {
+      "case": "synthetic_multichunk",
+      "optimized": 0.5291242003440857,
+      "upstream": 0.5291237235069275,
+      "absolute_error": 4.76837158203125e-07,
+      "pairs": 4,
+      "truncated_pairs": 0,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.24137569998856634
+    },
+    {
+      "case": "synthetic_evidence_truncation",
+      "optimized": 0.1432504504919052,
+      "upstream": 0.14325064420700073,
+      "absolute_error": 1.9371509552001953e-07,
+      "pairs": 1,
+      "truncated_pairs": 1,
+      "fallback_batches": 0,
+      "truncated_claim_pairs": 0,
+      "elapsed_seconds": 0.07998869998846203
+    },
+    {
+      "case": "synthetic_claim_fallback",
+      "optimized": 0.09795377403497696,
+      "upstream": 0.09795383363962173,
+      "absolute_error": 5.960464477539063e-08,
+      "pairs": 1,
+      "truncated_pairs": 1,
+      "fallback_batches": 1,
+      "truncated_claim_pairs": 1,
+      "elapsed_seconds": 0.07622740001534112
+    }
+  ]
+}

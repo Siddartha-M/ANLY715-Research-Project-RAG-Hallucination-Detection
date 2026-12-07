@@ -1,0 +1,60 @@
+{
+  "base_commit": "28b85fd3ad9cd50624cb071fcadf5010ef475aa1",
+  "cohort": {
+    "task": "QA",
+    "quality": "good",
+    "development_split": "train",
+    "development_responses": 4892,
+    "evaluation_split": "test",
+    "evaluation_responses": 875,
+    "target": "Any human hallucination label, including implicit_true"
+  },
+  "logistic_sha256": "bc3466fd3fcf7c95b23d6dbc19653f5a6992c953afc2fe42b6745c7d503e195a",
+  "alignscore": {
+    "checkpoint_revision": "305980e6d9de26a2a418f98805d42866ab281bcb",
+    "implementation_revision": "a0936d5afee642a46b22f6c02a163478447aa493",
+    "roberta_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "punkt_revision": "4f15a3d89eefe9748ec1c05be495d91289197155",
+    "mode": "nli_sp",
+    "device": "cuda:0",
+    "cpu_threads": 1,
+    "tokenizer_batch": 32,
+    "inference_microbatch": 32,
+    "mixed_precision": true
+  },
+  "thresholds": {
+    "0.05": {
+      "Statistical baseline": "0.6115630813879099",
+      "AlignScore-base nli_sp": "0.7257386147975922"
+    },
+    "0.10": {
+      "Statistical baseline": "0.4950623306235642",
+      "AlignScore-base nli_sp": "0.5303211212158203"
+    },
+    "0.20": {
+      "Statistical baseline": "0.3709333372212532",
+      "AlignScore-base nli_sp": "0.4013335704803467"
+    },
+    "0.30": {
+      "Statistical baseline": "0.3076081574709171",
+      "AlignScore-base nli_sp": "0.3301708698272705"
+    }
+  },
+  "bootstrap": {
+    "seed": 42,
+    "replicates": 2000,
+    "confidence": 0.95,
+    "primary_development_fpr_budget": 0.05
+  },
+  "frozen_source_sha256_lf": {
+    "phase1/export_pipeline.py": "453d4771af5d87bcfe4b5876ac4910ca02c63df55e8b6c2de73f666cf6ddca69",
+    "phase2/alignscore_base.py": "814e5b36aedb8765cb860459432255ae56de14930d5a88cfeedd11b78c83fea7",
+    "phase2/run_alignscore.py": "8b55b500bdccff830918a0a73dfd4031b1e6be7578c4a2827b6a9ba2d55cdf29",
+    "experiments/grouped_bootstrap/run.py": "f5e21795bc2ea91b3846e120c82cdeb1c3ffd021a8a85d98627d5c53c3b770dc",
+    "experiments/reproducibility/audit.py": "da58bbc9a32e6bb1679a8f241742fb8babfd6629f3cfadfdaf05516934132123",
+    "experiments/reproducibility/audit_report.json": "a6f89415f73f439cbcdc1a2a99fc25b60fa73412ed42f85e6c19c1cfbe539506",
+    "experiments/validation_inputs.py": "a4af0f16c1182ff82affa7514b57851b4290b1193192f3f8cb49fd143cbbc791",
+    "results/phase2/inference_metadata.json": "5da63d00c0678512d061ec7b9e842bdbd677a91e0b03253bf235e2d91487c9b3",
+    "models/phase1/full_l2_C1.json": "2ee1e1da58185c7797f31bd0d9f8f2de1088b9da004d72ded8c51daeb084b273"
+  }
+}

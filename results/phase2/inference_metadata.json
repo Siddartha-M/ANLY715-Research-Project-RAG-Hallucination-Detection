@@ -1,0 +1,92 @@
+{
+  "mode": "nli_sp",
+  "seed": 42,
+  "checkpoint_revision": "305980e6d9de26a2a418f98805d42866ab281bcb",
+  "checkpoint_first_uploaded_utc": "2023-06-01T17:09:47Z",
+  "implementation_revision": "a0936d5afee642a46b22f6c02a163478447aa493",
+  "roberta_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "punkt_revision": "4f15a3d89eefe9748ec1c05be495d91289197155",
+  "license": "MIT (checkpoint model card and upstream code)",
+  "assets": {
+    "AlignScore-base.ckpt": {
+      "url": "https://huggingface.co/yzha/AlignScore/resolve/305980e6d9de26a2a418f98805d42866ab281bcb/AlignScore-base.ckpt?download=true",
+      "sha256": "6aedb637f0596ab29baef91e94466a57f032e02feea654978518919fe0981607"
+    },
+    "punkt_tab.zip": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/4f15a3d89eefe9748ec1c05be495d91289197155/packages/tokenizers/punkt_tab.zip",
+      "sha256": "e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106"
+    },
+    "roberta-base/config.json": {
+      "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json",
+      "sha256": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9"
+    },
+    "roberta-base/merges.txt": {
+      "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/merges.txt",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "roberta-base/tokenizer.json": {
+      "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer.json",
+      "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+    },
+    "roberta-base/tokenizer_config.json": {
+      "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer_config.json",
+      "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+    },
+    "roberta-base/vocab.json": {
+      "url": "https://huggingface.co/FacebookAI/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/vocab.json",
+      "sha256": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+    },
+    "upstream/alignscore.py": {
+      "url": "https://raw.githubusercontent.com/yuh-zha/AlignScore/a0936d5afee642a46b22f6c02a163478447aa493/src/alignscore/alignscore.py",
+      "sha256": "51d7264e9bd44c2fea2a3c7aae8654d13b7a6c5bdd0d91d90f1a1457e9dee94f"
+    },
+    "upstream/inference.py": {
+      "url": "https://raw.githubusercontent.com/yuh-zha/AlignScore/a0936d5afee642a46b22f6c02a163478447aa493/src/alignscore/inference.py",
+      "sha256": "f116ce3bf3c4840d27ff8a55bbe1502db48c2e105fd5d2c0d91c23866aeaf368"
+    },
+    "upstream/model.py": {
+      "url": "https://raw.githubusercontent.com/yuh-zha/AlignScore/a0936d5afee642a46b22f6c02a163478447aa493/src/alignscore/model.py",
+      "sha256": "59ee0f17b40cb7521d3c07010a42253e524418940bfb840f006b6cee9148ee55"
+    },
+    "upstream/LICENSE": {
+      "url": "https://raw.githubusercontent.com/yuh-zha/AlignScore/a0936d5afee642a46b22f6c02a163478447aa493/LICENSE",
+      "sha256": "4051f24cdefbb6ea00416a0c5b9f4b5f38d0600216174a7782ae096f63b3656a"
+    }
+  },
+  "dataset_revision": "1d52a81c9e28e79e252a1945d858eb8dfd975c23",
+  "dataset_sha256": {
+    "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+    "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+  },
+  "phase1_OOF_sha256": "0c7d8397ebe70e8bce8af87f7931465976141ac794f8684b88d7ec25ef5d4191",
+  "phase1_latency_sha256": "40f26cd0a1df3da79f76e5710c4e6fef5410f74d89fa43e84b5f2db678979e8a",
+  "source_sha256": {
+    "alignscore_base.py": "8f4a3bf8a9a6539b0e68cdfc6fbe5c31d008bac7d51d0b44d4c6824e0acfd8c4",
+    "run_alignscore.py": "a003bdfdf59215d27cfe7a25d41d72f38d8ef7ccb1f93fba0e921666c58fe85a"
+  },
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "nltk": "3.9.1",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "requests": "2.34.2",
+    "psutil": "7.2.2",
+    "matplotlib": "3.10.3"
+  },
+  "device": "cuda:0",
+  "cpu_threads": 1,
+  "tokenizer_batch": 32,
+  "inference_microbatch": 32,
+  "mixed_precision": true,
+  "cuda_version": "12.4",
+  "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "responses": 4892,
+  "run_start_existing_scores": 128,
+  "new_score_seconds": 283.9296012001287
+}

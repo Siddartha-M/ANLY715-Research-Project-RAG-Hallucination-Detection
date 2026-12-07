@@ -1,0 +1,9 @@
+target,logistic_flag,alignscore_flag,responses
+0,0,0,663
+0,0,1,23
+0,1,0,28
+0,1,1,1
+1,0,0,103
+1,0,1,7
+1,1,0,45
+1,1,1,5

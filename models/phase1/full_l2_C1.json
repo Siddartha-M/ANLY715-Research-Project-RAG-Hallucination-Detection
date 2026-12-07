@@ -1,0 +1,83 @@
+{
+  "model": "full_l2_C1",
+  "model_sha256": "bc3466fd3fcf7c95b23d6dbc19653f5a6992c953afc2fe42b6745c7d503e195a",
+  "fit": "One refit on the official RAGTruth good-quality QA training cohort in Phase 1 order",
+  "target": "At least one annotated hallucination span, including implicit_true",
+  "features_in_order": [
+    "answer_word_count",
+    "context_word_count",
+    "length_ratio",
+    "lexical_precision",
+    "lexical_recall",
+    "jaccard_similarity",
+    "answer_number_count",
+    "unsupported_number_count",
+    "unsupported_number_ratio",
+    "unsupported_bigram_ratio"
+  ],
+  "positive_class": 1,
+  "configuration": {
+    "scaler": {
+      "copy": true,
+      "with_mean": true,
+      "with_std": true
+    },
+    "classifier": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 2000,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "dataset": {
+    "base_url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/1d52a81c9e28e79e252a1945d858eb8dfd975c23/dataset/",
+    "sha256": {
+      "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+      "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    }
+  },
+  "cohort": {
+    "development_responses": 4892,
+    "development_sources": 839,
+    "development_positives": 1546,
+    "held_out_responses_reserved": 875
+  },
+  "seed": 42,
+  "phase1_oof_predictions_sha256": "0c7d8397ebe70e8bce8af87f7931465976141ac794f8684b88d7ec25ef5d4191",
+  "phase1_run_metadata_sha256": "494e6740facb234f064e174d35532aadb96d4c527aaa3e33c6a33f6e18890647",
+  "recipe": {
+    "notebook": "ANLY715_RAGTruth_Baseline.ipynb",
+    "source_sha256_by_cell": {
+      "phase1-14": "8e8ac47a60bfd25f437a3c41d54320d1c2bb7d69787431e241d1b32412dbd005",
+      "phase1-23": "6c7a8153c86c311b22adc1f011750bb50c92b01e83df604796fab898833f86e6"
+    }
+  },
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "reload_verification": {
+    "method": "Exact type, parameters and fitted-state equality before and after joblib reload",
+    "rows_scored": 0,
+    "scaler_state_sha1": "506f9010a8f36e68670779f6fab987d471139429",
+    "classifier_state_sha1": "f183fc2479282d004b323135779ec1e4e7194ef0"
+  },
+  "evaluation_artifact": "results/oof_predictions.csv (grouped fold models)"
+}

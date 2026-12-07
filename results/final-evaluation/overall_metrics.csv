@@ -1,0 +1,3 @@
+model,responses,positives,auroc,average_precision
+Statistical baseline,875,160,0.808076923076923,0.5329986221004003
+AlignScore-base nli_sp,875,160,0.7996241258741259,0.38601845967633286

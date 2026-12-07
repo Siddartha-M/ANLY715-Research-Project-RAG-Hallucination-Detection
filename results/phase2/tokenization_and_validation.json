@@ -1,0 +1,20 @@
+{
+  "responses": 4892,
+  "sources": 839,
+  "positives": 1546,
+  "total_pairs": 46584,
+  "truncated_pairs": 247,
+  "responses_with_truncation": 94,
+  "fallback_batches": 0,
+  "responses_with_fallback": 0,
+  "truncated_claim_pairs": 0,
+  "largest_untruncated_pair": 713,
+  "context_chunks_median": 1.0,
+  "answer_sentences_median": 6.0,
+  "cpu_latency_status": "complete",
+  "responses_cpu_gpu_parity": 48,
+  "maximum_cpu_gpu_absolute_difference": 0.00041419267654418945,
+  "mean_cpu_gpu_absolute_difference": 0.00012009466687838179,
+  "predictions_sha256": "1a66dba8232de6a5f3fa81e7fd3836489c76f71fa731654f9f24b8a2f00eecf5",
+  "evaluation_source_sha256": "dd9f7adf445b861095a9b30bdc58e5a5be6829f8106a7f231f4d7343f361b8dc"
+}

@@ -1,0 +1,7 @@
+# Analysis-only subset of the repository's pinned dependencies.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+joblib==1.6.0
+threadpoolctl==3.8.0

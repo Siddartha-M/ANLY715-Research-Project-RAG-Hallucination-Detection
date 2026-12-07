@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "scope": "Archived development predictions only",
+  "cohort": {
+    "development_responses": 4892,
+    "development_sources": 839,
+    "development_positives": 1546
+  },
+  "ranking_metrics": [
+    {
+      "model": "Statistical baseline",
+      "auroc": 0.797028407188518,
+      "average_precision": 0.6558294460841576
+    },
+    {
+      "model": "AlignScore-base nli_sp",
+      "auroc": 0.7684184316930722,
+      "average_precision": 0.5062381651188956
+    }
+  ],
+  "fold_metric_rows_checked": 10,
+  "operating_points_checked": 8,
+  "limitations": [
+    "Does not independently verify raw dataset filters or annotations.",
+    "Does not rerun feature extraction, model fitting, inference or timing.",
+    "Does not audit calibration metrics or held-out performance."
+  ],
+  "python": "3.11.14",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "audit_source_sha256": "da58bbc9a32e6bb1679a8f241742fb8babfd6629f3cfadfdaf05516934132123",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "sha256": {
+    "results/oof_predictions.csv": "681b67fac008d385f64ad86c5b1395c73dfd7c3845ceb9eebb298647306666e3",
+    "results/phase2/development_predictions.csv": "fdf2a44c0d1e73f383c4f0923a14469c9d3c595436f4bca75bc059b1e01aa89c",
+    "results/run_metadata.json": "0d719b3e43d79a72325a80b026e4914cd3ff8309df17298f53d42617ac60d3b8",
+    "results/model_metrics.csv": "669ca9db6d5d266ef8baad26177ccebdc11795fa7ad6a56b2b6b9ed8006de852",
+    "results/phase2/model_metrics.csv": "92ddcf5f9905c1d2a7c6dd9a76c55cbef88402005f857eef28db43a254559ff0",
+    "results/phase2/fold_metrics.csv": "f0a07b5f5b1b12c34779778d5dc4bfd8c2017778ef0f67ee78ce3cdf58e3846e",
+    "results/recall_at_fpr.csv": "00686ca0fd0861dc6a6abf75844c70207a49576fd4c26f38a119d18f9086de15",
+    "results/phase2/recall_at_fpr.csv": "45d1d238433750fc7f583cadc03eb4dd3a43a0d9eb632309ca1a532e23931ad9"
+  }
+}

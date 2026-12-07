@@ -1,0 +1,5 @@
+model,metric,reported,recomputed,abs_diff
+Statistical baseline,auroc,0.797028407188518,0.797028407188518,0.0
+Statistical baseline,average_precision,0.6558294460841576,0.6558294460841576,0.0
+AlignScore-base nli_sp,auroc,0.7684184316930722,0.7684184316930722,0.0
+AlignScore-base nli_sp,average_precision,0.5062381651188956,0.5062381651188956,0.0

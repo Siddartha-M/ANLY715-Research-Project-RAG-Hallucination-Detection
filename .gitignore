@@ -1,0 +1,16 @@
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+.phase1-work/
+data/
+*.py[cod]
+.pytest_cache/
+/.env
+/.env.*
+!/.env.example
+
+# Local model refits, temporary downloads, and editor backups.
+/models/phase1/*.joblib
+*.part
+*.bak

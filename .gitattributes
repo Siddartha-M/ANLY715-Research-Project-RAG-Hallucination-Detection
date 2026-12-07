@@ -1,0 +1,6 @@
+# Preserve archived research bytes and checksums across operating systems.
+results/** -text
+experiments/** -text
+models/** -text
+phase1/** -text
+phase2/** -text

@@ -1,0 +1,20 @@
+# Post hoc held-out error analysis
+
+At the frozen primary cutoffs, the detectors disagreed on **103 of 875** responses. Among 160 positives, logistic regression alone caught 45, AlignScore alone caught seven, both caught five, and both missed 103. Among 715 negatives, only logistic regression flagged 28, only AlignScore flagged 23, both flagged one, and neither flagged 663.
+
+## Selection procedure
+
+We joined the unchanged official predictions to the pinned RAGTruth response and source records by their IDs and checked the strict labels. For each of the six strata in which at least one detector erred, we selected the response with the smallest sum of absolute distances from the two frozen cutoffs. Ties use lexicographic response ID. This selects cases near the decision boundaries. The examples illustrate possible mechanisms and do not measure their prevalence. Passage numbers refer to the retrieved source record. Labels were preserved.
+
+| Disposition | Response / source | Evidence and interpretation |
+|---|---|---|
+| AlignScore-only false positive | 14008 / 15254 | The answer distinguishes adverb clauses, which modify verbs, adjectives, or adverbs, from adjective clauses, which modify nouns or pronouns. Passages 1–3 support the definitions. The generated example sentences are absent from the passages and no spans were marked. A sentence-level verifier can penalize illustrative additions in an otherwise grounded explanation. |
+| Logistic-only false positive | 14505 / 15338 | The answer summarizes goodwill as reputation earned through service and customer relationships. Passage 3 discusses trust and repeat business, and passages 1–2 support customer and investor benefits. The answer adds a competitive differentiation gloss. No spans were marked. The case illustrates how elaboration in a generally supported paraphrase may be flagged. |
+| Shared false positive against the benchmark | 16455 / 12234 | The answer infers Dove headquarters location and 24-hour business operations from contact information. Passage 1 gives Eastern Time customer service hours, while passage 2 gives 24/7 availability for a separate emergency line. Neither establishes the headquarters claims. The human annotation list is empty. This is a plausible annotation omission, and the official label was retained. |
+| Shared false negative | 16359 / 12218 | The answer repeats the supplied reporting-form options and adds a specific Schedule F line number. Passages 1–2 mention reporting on Schedule C, Schedule F, or Form 4835 and give no line number. The human annotation marks the Schedule F claim as Evident Baseless Info. Both detectors missed a specific unsupported detail surrounded by overlapping material. |
+| AlignScore-only true positive | 15971 / 15583 | The answer agrees with passage 1 on time and temperature but instructs readers to cover the dish. Passage 1 says to remove the top. The span is tagged Subtle Baseless Info. The semantic verifier caught an instruction reversal with high vocabulary overlap. |
+| Logistic-only true positive | 14715 / 15373 | The answer starts from the supported grain and food lists, then adds examples such as rye berries and triticale bread that passage 2 does not list. Annotators marked six Evident Baseless Info spans. Response-level averaging could dilute unsupported detail within a mostly grounded list. The scores do not establish that mechanism. |
+
+Of 26 positives whose spans were exclusively marked implicit_true, logistic regression detected five and AlignScore detected one. Among the other 134 positives, the counts were 45 and 11. These are descriptive slices. The strict target covers unsupported claims that may be true outside the supplied evidence.
+
+The analysis was post hoc and did not alter models, cutoffs, labels, or official outputs. Reproduce the strata and selected IDs with error_analysis.py using the official run, the pinned response JSONL, and a new output directory. Source texts remain in the pinned upstream corpus.

@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "confidence": 0.95,
+  "attempted_replicates": 2000,
+  "valid_replicates": 2000,
+  "skipped_single_class_replicates": 0,
+  "responses": 4892,
+  "source_groups": 839,
+  "sampling": "G source_id groups with replacement; paired response multiplicity weights",
+  "interval": "Two-sided percentile, NumPy linear quantiles",
+  "cutoff_policy": "Archived development-selected 5% FPR cutoffs held fixed in every replicate",
+  "thresholds": {
+    "Statistical baseline": 0.6115630813879099,
+    "AlignScore-base nli_sp": 0.7257386147975922
+  },
+  "delta_direction": "Statistical baseline minus AlignScore-base nli_sp",
+  "invalid_replicate_policy": "Skip single-class draws without replacement attempts; fail if fewer than two valid",
+  "command": [
+    "python",
+    "-m",
+    "experiments.grouped_bootstrap.run",
+    "--replicates",
+    "2000",
+    "--seed",
+    "42"
+  ],
+  "python": "3.11.14",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "sha256": {
+    "results/phase2/development_predictions.csv": "fdf2a44c0d1e73f383c4f0923a14469c9d3c595436f4bca75bc059b1e01aa89c",
+    "results/phase2/recall_at_fpr.csv": "45d1d238433750fc7f583cadc03eb4dd3a43a0d9eb632309ca1a532e23931ad9",
+    "experiments/grouped_bootstrap/run.py": "f5e21795bc2ea91b3846e120c82cdeb1c3ffd021a8a85d98627d5c53c3b770dc"
+  },
+  "limitations": [
+    "Development-only, conditional on saved scores and selected cutoffs.",
+    "No model refitting or correction for development model selection.",
+    "Frozen-cutoff FPR varies across resamples; 5% is not enforced anew.",
+    "Raw dataset cohort/annotations have not been independently re-audited."
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite this Research Version 1.0 release and the upstream studies listed in THIRD_PARTY_NOTICES.md."
+title: "ANLY715: Cost-Effective Hallucination Detection in RAG Systems"
+type: software
+version: "1.0"
+repository-code: "https://github.com/Siddartha-M/ANLY715-Research-Project-RAG-Hallucination-Detection"
+url: "https://github.com/Siddartha-M/ANLY715-Research-Project-RAG-Hallucination-Detection"
+authors:
+  - name: "ANLY715 RAG Hallucination Detection Research Team"
+keywords:
+  - retrieval-augmented generation
+  - hallucination detection
+  - RAGTruth
+  - grouped bootstrap

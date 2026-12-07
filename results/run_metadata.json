@@ -1,0 +1,64 @@
+{
+  "dataset": {
+    "base_url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/1d52a81c9e28e79e252a1945d858eb8dfd975c23/dataset/",
+    "sha256": {
+      "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+      "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    }
+  },
+  "cohort": {
+    "development_responses": 4892,
+    "development_sources": 839,
+    "development_positives": 1546,
+    "held_out_responses_reserved": 875
+  },
+  "seed": 42,
+  "cross_validation": {
+    "splitter": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "group": "source_id"
+  },
+  "primary_model": "full_l2_C1",
+  "primary_features": [
+    "answer_word_count",
+    "context_word_count",
+    "length_ratio",
+    "lexical_precision",
+    "lexical_recall",
+    "jaccard_similarity",
+    "answer_number_count",
+    "unsupported_number_count",
+    "unsupported_number_ratio",
+    "unsupported_bigram_ratio"
+  ],
+  "highest_ap_model": "full_l1_C1",
+  "selection_ap_margin": 0.002,
+  "selection_rule": "Max pooled OOF AP within 0.002; prefer no TF-IDF, fewer features, default L2 C=1, then higher AP and AUROC.",
+  "latency": {
+    "model": "full_l2_C1",
+    "device": "CPU",
+    "threads": 1,
+    "batch_size": 1,
+    "sample_size": 200,
+    "warmup_responses": 10,
+    "scope": "In-memory text through feature extraction and predict_proba, including DataFrame assembly",
+    "median_ms": 1.6446500085294247,
+    "p95_ms": 1.9872249918989835,
+    "fit_seconds": 0.010421500017400831
+  },
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.3",
+    "requests": "2.34.2",
+    "nbclient": "0.10.2",
+    "nbformat": "5.10.4",
+    "ipykernel": "6.30.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "validated_response_ids": 4892,
+  "resumed_response_ids": 128,
+  "exhaustive_operating_point_checks": 8,
+  "verified_upstream_reference_cases": 13,
+  "all_predictions_reconciled_with_durable_cache": true,
+  "phase2_artifact_sha256": {
+    "cpu_latency.png": "0a0344abd7b3e50f70aa887e0214be4d412bfaef069d3e80d981f2ec217fd32d",
+    "cpu_latency_samples.csv": "20d2a26111cff7d0d8807d30ce5a65db7d3f27c72b97e5c45683b22c06328e2b",
+    "cpu_latency_summary.json": "b3eec191994ee042cbcd99edb24b876d21b71773fb8e4488afc8a786bf012406",
+    "development_discrimination.png": "d5bfc24407748426497497aa5629a47cfe1118ac35f78e528a9412e083137a09",
+    "development_operating_points.png": "c35371adc7e398d65144ac56017cf493e3c437fa1588ddbed1270bfccf346a19",
+    "development_predictions.csv": "1a66dba8232de6a5f3fa81e7fd3836489c76f71fa731654f9f24b8a2f00eecf5",
+    "fold_metrics.csv": "953e8351f8af9e8cdb52ff4d2ccc5c71c7782eb6b74009bb0289f19c2d0c914e",
+    "inference_metadata.json": "b7c31b670040908b0e3e03f549f01dc05576f9fbebbd7dd84ed31b99f24c2290",
+    "model_metrics.csv": "8a6f4f9b620966dfb31ad03a2d8d3baee30f582642547efc4d49ec31ac689a5d",
+    "recall_at_fpr.csv": "5c1e97f92c7d879f2e27ad989f156d7cea98773da3d1f64df21aac0c41d1ba63",
+    "runtime_pilot.json": "b560b0a2d228593d156210dbf58f291803ad3c10fe980a5a6fc49f9c224ce936",
+    "runtime_pilot_responses.csv": "2dc04790c3324eb2ca14f69d4fcc2080f87730c4d6e46526c753967bc203c4fb",
+    "tokenization_and_validation.json": "1a5a73bf8d91940707a2f34e57def315258fce746c6703877b10db6bb42bc43d",
+    "upstream_parity.json": "ff8aa2fb52e3dd0e190b2162519246095c19be71021fadeac9016efab1f0feeb"
+  }
+}

@@ -1,0 +1,17 @@
+model,metric,original,reproduced,matches_4_decimals
+full_l2_C1,Accuracy,0.7655,0.7655355682747342,True
+full_l2_C1,Precision,0.6924,0.6923818707810994,True
+full_l2_C1,Recall,0.4644,0.4644243208279431,True
+full_l2_C1,Specificity,0.9047,0.9046622833233712,True
+full_l2_C1,FPR,0.0953,0.09533771667662881,True
+full_l2_C1,F1,0.5559,0.5559427022841656,True
+full_l2_C1,AUROC,0.797,0.797028407188518,True
+full_l2_C1,Average Precision,0.6558,0.6558294460841576,True
+reduced_l2_C1,Accuracy,0.7527,0.7526573998364677,True
+reduced_l2_C1,Precision,0.6609,0.6609195402298851,True
+reduced_l2_C1,Recall,0.4463,0.4463130659767141,True
+reduced_l2_C1,Specificity,0.8942,0.8942020322773461,True
+reduced_l2_C1,FPR,0.1058,0.10579796772265392,True
+reduced_l2_C1,F1,0.5328,0.5328185328185329,True
+reduced_l2_C1,AUROC,0.7882,0.7881639678664799,True
+reduced_l2_C1,Average Precision,0.6433,0.6433340236174369,True

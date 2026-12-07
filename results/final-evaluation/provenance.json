@@ -1,0 +1,20 @@
+{
+  "responses": 875,
+  "positives": 160,
+  "source_groups": 150,
+  "completed_utc": "2026-12-06T21:48:50.555299+00:00",
+  "elapsed_seconds": 83.59122030000071,
+  "protocol_sha256": "c059e1e8b1cf9c257f8addb3ac78fb52ff865a0768d681bbc6e06b63b493d022",
+  "evaluation_source_sha256": "bdab245ae83ac8758bc978bec40723d03cb590086d7c711a93446fa51225cf89",
+  "dataset_revision": "1d52a81c9e28e79e252a1945d858eb8dfd975c23",
+  "artifact_sha256": {
+    "overall_metrics.csv": "4b207a207080be4a2c366fff178b41df4881be4f25efe675e75f5b49c8ad72c0",
+    "operating_points.csv": "01cee35e0ae6678e9d6746751aa6b038bdf4c6f9df8aca85344ec542f1d87b5d",
+    "bootstrap_intervals.csv": "a6b325676beb937552d907fc55ad4b04c787d45591e01a4904ec71a91824cf37",
+    "generator_metrics.csv": "3733c015cfd28847a5aa7240f3f21fac3c60b8137434c9aadaab5a0d76d5f579",
+    "roc_pr.png": "51b57647d59f6e816a302b26b05b8a240e35a45328d8f97628eccf70026392eb"
+  },
+  "official_predictions_sha256": "00e05b15c1d8449d7f1e3a571edfc2546f02bd54c37ed4edcbab4635abc9c10a",
+  "valid_bootstrap_draws": 2000,
+  "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU"
+}

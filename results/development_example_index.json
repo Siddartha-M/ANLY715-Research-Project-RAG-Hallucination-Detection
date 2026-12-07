@@ -1,0 +1,40 @@
+[
+  {
+    "response_id": "14666",
+    "generator": "mistral-7B-instruct",
+    "target": 0,
+    "annotations": []
+  },
+  {
+    "response_id": "16950",
+    "generator": "gpt-4-0613",
+    "target": 0,
+    "annotations": []
+  },
+  {
+    "response_id": "13858",
+    "generator": "llama-2-13b-chat",
+    "target": 1,
+    "annotations": [
+      {
+        "start": 480,
+        "end": 510,
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false
+      }
+    ]
+  },
+  {
+    "response_id": "12982",
+    "generator": "llama-2-13b-chat",
+    "target": 1,
+    "annotations": [
+      {
+        "start": 363,
+        "end": 385,
+        "label_type": "Evident Conflict",
+        "implicit_true": false
+      }
+    ]
+  }
+]
