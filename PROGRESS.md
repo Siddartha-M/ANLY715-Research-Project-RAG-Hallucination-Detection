@@ -170,3 +170,13 @@ The error audit covered all 875 responses at the frozen primary cutoffs. It iden
 The complete notebook executed from a fresh local Windows kernel in an isolated repository snapshot. The held-out sections only read saved artifacts. Colab compatibility was assessed from portable relative paths, input requirements and a Python 3.11 display environment. A live Colab runtime was not tested.
 
 [Manuscript material](experiments/final-evaluation/MANUSCRIPT.md) is ready for integration. LLM judging and hybrid routing remain deferred extensions.
+
+## Final documentation checkpoint — December 12, 2026
+
+This checkpoint records current status. Earlier entries reflect the status at their original checkpoints.
+
+- Research Version 1.0 experiments are complete, including the approved frozen held-out evaluation, grouped statistical validation, matched CPU efficiency comparison, and descriptive error analysis.
+- Research Version 1.0 is published in the public repository. The release includes the frozen protocol, implementation, and archived results.
+- The [six-cell saved-results notebook](Review_Research_V1.ipynb) executed successfully in hosted Google Colab on CPU. Its final check verified recall and observed false-positive rates against all eight saved confusion matrices. This verification covers the archived-results workflow. Independent end-to-end training and inference reproduction remains unverified.
+- Literature synthesis is complete and integrated into manuscript v1.2. Workstream leadership is confirmed. Final individual contribution review, public-sharing approvals, and submission review are pending. Presentation delivery and assignment submission remain unconfirmed.
+- LLM judging and hybrid routing are deferred research extensions.

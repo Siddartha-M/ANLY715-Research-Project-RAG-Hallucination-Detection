@@ -8,7 +8,7 @@ The development cohort is the 4,892 good-quality QA responses from the official 
 
 ## Public research release
 
-This export is based on Research Version 1.0 at source commit `ae330b5`. It includes the code, tabular results, figures, frozen protocol and contributor credits. The [provenance record](results/final-evaluation/provenance.json) identifies the official held-out run. The release excludes corpus text, downloaded assets, and the fitted binary. The [third-party notices](THIRD_PARTY_NOTICES.md) describe upstream terms and attribution.
+Research Version 1.0 is the completed experimental release. This public export is based on source commit `ae330b5`. It includes the code, tabular results, figures, frozen protocol and contributor credits. The [provenance record](results/final-evaluation/provenance.json) identifies the official held-out run. The release excludes corpus text, downloaded assets, and the fitted binary. The [third-party notices](THIRD_PARTY_NOTICES.md) describe upstream terms and attribution.
 
 | Held-out model | AUROC | Average precision | Recall at primary frozen cutoff | Observed FPR |
 |---|---:|---:|---:|---:|
@@ -17,13 +17,9 @@ This export is based on Research Version 1.0 at source commit `ae330b5`. It incl
 
 The primary cutoffs were selected under the 5% development FPR budget. The held-out paired bootstrap interval includes zero for the AUROC difference. Average precision and primary recall favor logistic regression. See the [archived intervals](results/final-evaluation/bootstrap_intervals.csv) and [manuscript material](experiments/final-evaluation/MANUSCRIPT.md).
 
-## Start contributing
+## Project status
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md) for environment setup and branch workflow. Choose a task with the team using [TASKS.md](TASKS.md), follow [DATA_CONTRACT.md](DATA_CONTRACT.md) for analysis, and record agreed leads and evidence in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
-
-The final research report and presentation are both due **December 7, 2026**.
-
-Use Microsoft Teams for the shared manuscript, literature coordination, presentation, and team communication. Use GitHub for code, reproducible analyses, figures, experimental artifacts, and technical contribution tracking.
+The experiments, statistical validation, efficiency comparison, and descriptive error analysis are complete. Manuscript integration is complete through v1.2. The team has confirmed workstream leadership. Final contribution review and submission review are pending. See [TASKS.md](TASKS.md) for deliverable status and [CONTRIBUTING.md](CONTRIBUTING.md) for work on future extensions.
 
 ## Current results
 
@@ -38,7 +34,8 @@ Phase 1 reproduced the original baselines and compared 48 feature and regulariza
 
 | Path | Contents |
 |---|---|
-| [ANLY715_RAGTruth_Baseline.ipynb](ANLY715_RAGTruth_Baseline.ipynb) | Master notebook with the Phase 1 recipe and saved Phase 2 tables and figures |
+| [Review_Research_V1.ipynb](Review_Research_V1.ipynb) | CPU notebook for reviewing and checking saved Version 1.0 results |
+| [ANLY715_RAGTruth_Baseline.ipynb](ANLY715_RAGTruth_Baseline.ipynb) | Master notebook with the Phase 1 recipe and saved development and held-out results |
 | [phase1/export_pipeline.py](phase1/export_pipeline.py) | Refit and export the selected pipeline from the pinned Phase 1 cohort |
 | [models/phase1/](models/phase1/) | Feature order, frozen model configuration, checksum and provenance |
 | [phase2/](phase2/) | Pinned AlignScore scorer, resumable inference, CPU benchmark, parity and reporting |
@@ -49,7 +46,7 @@ The local environment, IDE files, cached datasets, downloaded weights, resumable
 
 ## Local environment and saved results
 
-The experiments and Phase 2 notebook display cells were verified locally on Windows with Python 3.11.9. The original Phase 2 GPU run used PyTorch 2.6.0 with CUDA 12.4. Colab setup is supported by the notebook's relative paths and setup instructions, with live Colab execution still unverified.
+The experiments and Phase 2 notebook display cells were verified locally on Windows with Python 3.11.9. The original Phase 2 GPU run used PyTorch 2.6.0 with CUDA 12.4. For hosted verification of the archived results, use the dedicated saved-results workflow below.
 
 From the repository root in PowerShell, create an environment only if one is absent and install the base dependencies.
 
@@ -59,7 +56,7 @@ if (!(Test-Path '.venv/Scripts/python.exe')) { py -3.11 -m venv .venv }
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-Open the master notebook to view the saved tables and figures. To refresh the display, select the project interpreter and run the Phase 2 and final Version 1.0 display cells from the repository root. They read local CSV, JSON and PNG files. To open the project in Colab, retain the repository layout including `results/phase2/`, set the working directory to the checkout root, and install the requirements before running the display cells.
+Open the master notebook to view the saved tables and figures. To refresh the display, select the project interpreter and run the Phase 2 and final Version 1.0 display cells from the repository root. They read local CSV, JSON and PNG files.
 
 ## Full experimental reproduction
 
@@ -109,7 +106,7 @@ It runs offline from the saved predictions.
 
 The official held-out evaluation is complete. The published [summary artifacts](results/final-evaluation/) and [master notebook](ANLY715_RAGTruth_Baseline.ipynb) contain the result tables and curves. The official run directory remains a separate, ignored local archive. [Error analysis](experiments/final-evaluation/ERROR_ANALYSIS.md) documents the frozen-cutoff strata and selected cases. [Manuscript material](experiments/final-evaluation/MANUSCRIPT.md) summarizes the findings.
 
-From a checkout root, run the final notebook display cells with pandas and IPython to read the archived tables, ROC/PR figure, and error analysis. This path needs no GPU or model weights. Run the full notebook only in an isolated copy because Phase 1 regenerates development artifacts. On Colab, first make the full checkout available and set the working directory to its root. The artifact display cells use relative paths and standard notebook display APIs. Local execution is verified, and a live Colab run has not been performed.
+From a checkout root, run the final notebook display cells with pandas and IPython to read the archived tables, ROC/PR figure, and error analysis. This path needs no GPU or model weights. Run the full notebook only in an isolated copy because Phase 1 regenerates development artifacts. The artifact display cells use relative paths and standard notebook display APIs.
 
 ### Saved-results review in Colab
 
@@ -117,6 +114,12 @@ From a checkout root, run the final notebook display cells with pandas and IPyth
 2. Connect to a standard CPU runtime and choose **Runtime → Run all**. The setup cell clones the public main branch and sets the working directory automatically.
 3. Confirm that the development and held-out tables, efficiency comparison, ROC/PR curves, error strata, and confusion-matrix verification are displayed.
 
-The review uses pandas, NumPy and IPython from the standard Colab environment. It reads committed result files without downloading datasets or model assets. It works locally from the checkout root by opening [Review_Research_V1.ipynb](Review_Research_V1.ipynb). The hosted GitHub entry point can be verified after publication.
+The review uses pandas, NumPy and IPython from the standard Colab environment. It reads committed result files without downloading datasets or model assets. It works locally from the checkout root by opening [Review_Research_V1.ipynb](Review_Research_V1.ipynb). All six code cells successfully ran in hosted Google Colab on CPU, including verification of recall and observed FPR against all eight saved confusion matrices. This verification covers saved results. Independent end-to-end reproduction of training and inference remains unverified.
 
-LLM judging and hybrid routing are deferred extensions outside Research Version 1.0. Manuscript and presentation assembly remain separate deliverables.
+LLM judging and hybrid routing are deferred extensions outside Research Version 1.0.
+
+### Key scholarly references
+
+- Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. [NeurIPS proceedings](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html)
+- Niu et al. (2024), RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models. [ACL Anthology](https://aclanthology.org/2024.acl-long.585/)
+- Zha et al. (2023), AlignScore: Evaluating Factual Consistency with a Unified Alignment Function. [ACL Anthology](https://aclanthology.org/2023.acl-long.634/)
