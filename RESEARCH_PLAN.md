@@ -1,5 +1,14 @@
 # Research Plan — RAG Hallucination Detection
 
+## Final status
+
+- The presentation was shortened to five minutes and submitted separately through Canvas.
+- The literature review is complete and integrated into finalized manuscript v1.4. Manuscript submission has not been confirmed.
+- The [saved-results review notebook](Review_Research_V1.ipynb) was successfully verified in hosted Google Colab. That verification covers saved results.
+- Research Version 1.0 experiments, including the held-out evaluation, are complete and frozen.
+
+The plan below records the original research and deliverable requirements. For current deliverable status, the finalized manuscript and [README](README.md#project-status) take precedence over historical planning statements.
+
 ## Research objective
 
 Investigate whether computationally inexpensive hallucination detection methods can achieve competitive performance relative to pretrained semantic verifiers and LLM-based judges in retrieval-augmented question-answering systems.

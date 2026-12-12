@@ -19,7 +19,7 @@ The primary cutoffs were selected under the 5% development FPR budget. The held-
 
 ## Project status
 
-The experiments, statistical validation, efficiency comparison, and descriptive error analysis are complete. Manuscript integration is complete through v1.2. The team has confirmed workstream leadership. Final contribution review and submission review are pending. See [TASKS.md](TASKS.md) for deliverable status and [CONTRIBUTING.md](CONTRIBUTING.md) for work on future extensions.
+The experiments, statistical validation, efficiency comparison, and descriptive error analysis are complete. Manuscript v1.4 is final, with five confirmed authors. The group presentation was submitted separately through Canvas. Final manuscript submission has not been confirmed. See [TASKS.md](TASKS.md) for deliverable status and [CONTRIBUTING.md](CONTRIBUTING.md) for work on future extensions.
 
 ## Current results
 

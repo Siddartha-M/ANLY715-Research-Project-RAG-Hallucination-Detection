@@ -25,7 +25,7 @@ For explicit regeneration, use the [Phase 1 commands](README.md#regenerate-phase
 
 Use Microsoft Teams for the shared manuscript, literature coordination, presentation, and team communication. Use GitHub for code, reproducible analyses, figures, experimental artifacts, and technical contribution tracking.
 
-The final research report and presentation are both due **December 7, 2026**.
+See the [project status in the README](README.md#project-status) for the current release and deliverable status.
 
 ## Branches, reviews, and experiments
 
