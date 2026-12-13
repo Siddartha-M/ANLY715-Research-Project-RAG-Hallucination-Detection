@@ -1,0 +1,294 @@
+{
+  "cohort": {
+    "total": 4892,
+    "positives": 1546,
+    "negatives": 3346,
+    "source_groups": 839,
+    "response_ids_unique": true,
+    "exact_archive_id_source_label_match": true
+  },
+  "predictor_rank": 10,
+  "intercept_augmented_rank": 11,
+  "constant_predictors": [],
+  "standardized_singular_values": [
+    134.40989821339429,
+    118.28196666367172,
+    88.38795279123677,
+    66.52928738714442,
+    46.53464183146329,
+    34.15658367230999,
+    23.626161647035378,
+    20.515290838454728,
+    15.76139723647476,
+    8.070931285893506
+  ],
+  "standardized_condition_number": 16.65357979794945,
+  "upper_absolute_predictor_correlations": [
+    [
+      "lexical_recall",
+      "jaccard_similarity",
+      0.9373575103585594
+    ],
+    [
+      "lexical_precision",
+      "unsupported_bigram_ratio",
+      -0.9031162016774992
+    ],
+    [
+      "unsupported_number_count",
+      "unsupported_number_ratio",
+      0.8619962469385046
+    ],
+    [
+      "answer_word_count",
+      "length_ratio",
+      0.7327938867257346
+    ],
+    [
+      "jaccard_similarity",
+      "unsupported_bigram_ratio",
+      -0.7119047400521169
+    ]
+  ],
+  "supplied_descriptives_and_vifs_match_at_4dp": true,
+  "bin_counts": {
+    "answer_number_count": 8,
+    "answer_word_count": 10,
+    "context_word_count": 10,
+    "jaccard_similarity": 10,
+    "length_ratio": 10,
+    "lexical_precision": 10,
+    "lexical_recall": 10,
+    "unsupported_bigram_ratio": 10,
+    "unsupported_number_count": 3,
+    "unsupported_number_ratio": 3
+  },
+  "fold_details": [
+    {
+      "fold": 1,
+      "training_n": 3908,
+      "validation_n": 984,
+      "validation_positives": 316,
+      "validation_groups": 169,
+      "baseline_refit_iterations": 23,
+      "baseline_refit_AP": 0.6494140036878979,
+      "baseline_refit_AUROC": 0.7994675206548927,
+      "reviewer_linear_refit_iterations": 23,
+      "reviewer_linear_refit_AP": 0.6494140036878979,
+      "reviewer_linear_refit_AUROC": 0.7994675206548927,
+      "spline_iterations": 106,
+      "spline_AP": 0.6465651037082994,
+      "spline_AUROC": 0.8053371105889487,
+      "spline_basis_columns": 50,
+      "spline_basis_centered_rank": 46,
+      "spline_constant_basis_columns": [
+        "unsupported_number_count_sp_0",
+        "unsupported_number_count_sp_1",
+        "unsupported_number_ratio_sp_0",
+        "unsupported_number_ratio_sp_1"
+      ],
+      "quantile_knots_with_repetitions": {
+        "unsupported_number_count": [
+          0.0,
+          0.0,
+          0.0,
+          12.0
+        ],
+        "unsupported_number_ratio": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "training_n": 3912,
+      "validation_n": 980,
+      "validation_positives": 322,
+      "validation_groups": 168,
+      "baseline_refit_iterations": 24,
+      "baseline_refit_AP": 0.6492257903267544,
+      "baseline_refit_AUROC": 0.7843738790613378,
+      "reviewer_linear_refit_iterations": 24,
+      "reviewer_linear_refit_AP": 0.6492257903267544,
+      "reviewer_linear_refit_AUROC": 0.7843738790613378,
+      "spline_iterations": 94,
+      "spline_AP": 0.6575191165991923,
+      "spline_AUROC": 0.7944410881836547,
+      "spline_basis_columns": 50,
+      "spline_basis_centered_rank": 46,
+      "spline_constant_basis_columns": [
+        "unsupported_number_count_sp_0",
+        "unsupported_number_count_sp_1",
+        "unsupported_number_ratio_sp_0",
+        "unsupported_number_ratio_sp_1"
+      ],
+      "quantile_knots_with_repetitions": {
+        "unsupported_number_count": [
+          0.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        "unsupported_number_ratio": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "training_n": 3915,
+      "validation_n": 977,
+      "validation_positives": 321,
+      "validation_groups": 168,
+      "baseline_refit_iterations": 28,
+      "baseline_refit_AP": 0.7045553303444936,
+      "baseline_refit_AUROC": 0.8205588481118454,
+      "reviewer_linear_refit_iterations": 28,
+      "reviewer_linear_refit_AP": 0.7045553303444936,
+      "reviewer_linear_refit_AUROC": 0.8205588481118454,
+      "spline_iterations": 108,
+      "spline_AP": 0.7141319743978565,
+      "spline_AUROC": 0.8319561583466302,
+      "spline_basis_columns": 50,
+      "spline_basis_centered_rank": 46,
+      "spline_constant_basis_columns": [
+        "unsupported_number_count_sp_0",
+        "unsupported_number_count_sp_1",
+        "unsupported_number_ratio_sp_0",
+        "unsupported_number_ratio_sp_1"
+      ],
+      "quantile_knots_with_repetitions": {
+        "unsupported_number_count": [
+          0.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        "unsupported_number_ratio": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "fold": 4,
+      "training_n": 3912,
+      "validation_n": 980,
+      "validation_positives": 264,
+      "validation_groups": 168,
+      "baseline_refit_iterations": 27,
+      "baseline_refit_AP": 0.6111793635189884,
+      "baseline_refit_AUROC": 0.7967559674961909,
+      "reviewer_linear_refit_iterations": 27,
+      "reviewer_linear_refit_AP": 0.6111793635189884,
+      "reviewer_linear_refit_AUROC": 0.7967559674961909,
+      "spline_iterations": 99,
+      "spline_AP": 0.6243617272929882,
+      "spline_AUROC": 0.8051887590993736,
+      "spline_basis_columns": 50,
+      "spline_basis_centered_rank": 46,
+      "spline_constant_basis_columns": [
+        "unsupported_number_count_sp_0",
+        "unsupported_number_count_sp_1",
+        "unsupported_number_ratio_sp_0",
+        "unsupported_number_ratio_sp_1"
+      ],
+      "quantile_knots_with_repetitions": {
+        "unsupported_number_count": [
+          0.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        "unsupported_number_ratio": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "fold": 5,
+      "training_n": 3921,
+      "validation_n": 971,
+      "validation_positives": 323,
+      "validation_groups": 166,
+      "baseline_refit_iterations": 26,
+      "baseline_refit_AP": 0.6757931262363291,
+      "baseline_refit_AUROC": 0.7913704468142032,
+      "reviewer_linear_refit_iterations": 26,
+      "reviewer_linear_refit_AP": 0.6757931262363291,
+      "reviewer_linear_refit_AUROC": 0.7913704468142032,
+      "spline_iterations": 107,
+      "spline_AP": 0.6900611726915887,
+      "spline_AUROC": 0.8071274318694339,
+      "spline_basis_columns": 50,
+      "spline_basis_centered_rank": 46,
+      "spline_constant_basis_columns": [
+        "unsupported_number_count_sp_0",
+        "unsupported_number_count_sp_1",
+        "unsupported_number_ratio_sp_0",
+        "unsupported_number_ratio_sp_1"
+      ],
+      "quantile_knots_with_repetitions": {
+        "unsupported_number_count": [
+          0.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        "unsupported_number_ratio": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "regenerated_assignments_match_archive": true,
+  "pooled_oof_metrics": {
+    "archived": {
+      "ap": 0.6558294460841576,
+      "auroc": 0.797028407188518
+    },
+    "baseline_refit": {
+      "ap": 0.6558294460841576,
+      "auroc": 0.797028407188518
+    },
+    "reviewer_linear_refit": {
+      "ap": 0.6558294460841576,
+      "auroc": 0.797028407188518
+    },
+    "spline": {
+      "ap": 0.6632263705065193,
+      "auroc": 0.8075694637222024
+    },
+    "baseline_minus_saved_absolute_score_max": 0.0,
+    "reviewer_linear_minus_baseline_absolute_score_max": 0.0,
+    "spline_minus_linear": {
+      "ap": 0.007396924422361728,
+      "auroc": 0.010541056533684423
+    }
+  },
+  "repository_commit": "c239f53139ee0db70886350b5358b2c94d627053",
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "metadata_sha256": "494e6740facb234f064e174d35532aadb96d4c527aaa3e33c6a33f6e18890647",
+  "archived_oof_sha256": "0c7d8397ebe70e8bce8af87f7931465976141ac794f8684b88d7ec25ef5d4191"
+}

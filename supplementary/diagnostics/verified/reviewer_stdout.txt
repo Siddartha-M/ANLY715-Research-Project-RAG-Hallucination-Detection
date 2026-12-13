@@ -1,0 +1,13 @@
+                          halluc_mean  halluc_sd  supported_mean  supported_sd    SMD     VIF
+answer_word_count             152.380     62.640         110.485        54.078  0.716   9.606
+context_word_count            242.066     85.004         246.586        86.600 -0.053   4.805
+length_ratio                    0.693      0.363           0.482         0.260  0.668  11.368
+lexical_precision               0.575      0.145           0.713         0.167 -0.878   7.838
+lexical_recall                  0.451      0.158           0.441         0.183  0.057  34.199
+jaccard_similarity              0.335      0.121           0.375         0.155 -0.289  37.959
+answer_number_count             5.038      3.962           3.190         3.489  0.495   2.291
+unsupported_number_count        1.291      1.888           0.457         1.159  0.533   5.226
+unsupported_number_ratio        0.171      0.218           0.066         0.157  0.552   4.059
+unsupported_bigram_ratio        0.678      0.151           0.543         0.194  0.775   6.633
+linear  AP, AUROC: 0.6558 0.7970
+spline  AP, AUROC: 0.6632 0.8076

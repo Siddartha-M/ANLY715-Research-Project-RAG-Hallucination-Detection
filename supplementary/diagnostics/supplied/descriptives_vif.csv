@@ -1,0 +1,11 @@
+,halluc_mean,halluc_sd,supported_mean,supported_sd,SMD,VIF
+answer_word_count,152.3803,62.6404,110.4854,54.0784,0.716,9.6059
+context_word_count,242.066,85.0036,246.5858,86.6005,-0.0527,4.8047
+length_ratio,0.6927,0.3629,0.4817,0.2605,0.6682,11.3684
+lexical_precision,0.5753,0.1449,0.7125,0.167,-0.8778,7.8381
+lexical_recall,0.4507,0.1579,0.4409,0.1825,0.0572,34.1989
+jaccard_similarity,0.335,0.1206,0.3751,0.1549,-0.2886,37.9591
+answer_number_count,5.0382,3.9619,3.1901,3.4894,0.4951,2.2907
+unsupported_number_count,1.2911,1.8883,0.4567,1.1589,0.5326,5.2259
+unsupported_number_ratio,0.1705,0.2182,0.0656,0.1567,0.5523,4.0586
+unsupported_bigram_ratio,0.6777,0.1514,0.5428,0.1944,0.7746,6.6334

@@ -108,6 +108,8 @@ The official held-out evaluation is complete. The published [summary artifacts](
 
 From a checkout root, run the final notebook display cells with pandas and IPython to read the archived tables, ROC/PR figure, and error analysis. This path needs no GPU or model weights. Run the full notebook only in an isolated copy because Phase 1 regenerates development artifacts. The artifact display cells use relative paths and standard notebook display APIs.
 
+The [supplementary development diagnostics](supplementary/diagnostics/) document the post hoc predictor summaries, VIF checks, and grouped spline sensitivity used in manuscript v1.6. The Research Version 1.0 experiments and held-out results remain frozen.
+
 ### Saved-results review in Colab
 
 1. Open [the review notebook](https://colab.research.google.com/github/Siddartha-M/ANLY715-Research-Project-RAG-Hallucination-Detection/blob/main/Review_Research_V1.ipynb).

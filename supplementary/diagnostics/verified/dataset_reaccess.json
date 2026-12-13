@@ -1,0 +1,26 @@
+{
+  "revision": "1d52a81c9e28e79e252a1945d858eb8dfd975c23",
+  "expected_hash_source": "c239f53:results/run_metadata.json",
+  "original_acquisition": "not recorded",
+  "supplied_zip_sha256": "59511f851b170f6b3538d0aef3c5c50464a4c76886724aa16b9228bd282509bb",
+  "files": [
+    {
+      "file": "response.jsonl",
+      "url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/1d52a81c9e28e79e252a1945d858eb8dfd975c23/dataset/response.jsonl",
+      "started_at": "2026-12-12T18:48:00.8307238-05:00",
+      "completed_at": "2026-12-12T18:48:02.7978986-05:00",
+      "bytes": 21458735,
+      "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+      "expected_sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+    },
+    {
+      "file": "source_info.jsonl",
+      "url": "https://raw.githubusercontent.com/ParticleMedia/RAGTruth/1d52a81c9e28e79e252a1945d858eb8dfd975c23/dataset/source_info.jsonl",
+      "started_at": "2026-12-12T18:48:02.9147407-05:00",
+      "completed_at": "2026-12-12T18:48:03.9293808-05:00",
+      "bytes": 15117971,
+      "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+      "expected_sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+    }
+  ]
+}
